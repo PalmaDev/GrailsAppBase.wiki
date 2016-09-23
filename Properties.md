@@ -32,3 +32,4 @@ dataSource {
   }
 }
 
+Next, create the database in your local server mysql with same name.
