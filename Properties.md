@@ -1,9 +1,10 @@
-Create a new folder in $HOME with name ".folderProperties"
+Create a new folder in $HOME with name "_.folderProperties_"
 
-Inside must create a new file with name "fileProperties-development.groovy"
+Inside must create a new file with name "_fileProperties-development.groovy_"
 
 And then, open this file and put the config for database:
-``
+
+```
 dataSource {
   pooled = true
   dbCreate = "none"
@@ -31,5 +32,6 @@ dataSource {
     defaultTransactionIsolation = java.sql.Connection.TRANSACTION_READ_COMMITTED
   }
 }
-``
+```
+
 Next, create the database in your local server mysql with same name.
