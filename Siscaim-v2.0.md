@@ -1,20 +1,20 @@
 #SISCAIM v2.0
 
-##MODULOS
+## MODULOS
 
-###ADMINISTRACION DEL SISTEMA
+### ADMINISTRACION DEL SISTEMA
 - Catálogos del sistema: Sucursales, Rutas
 - Información de la empresa
 - Usuarios del sistema
-###RECURSOS HUMANOS
+### RECURSOS HUMANOS
 - Empleados
 - Nómina
-###INVENTARIO
+### INVENTARIO
 - Productos
 - Proveedores
 - Compras
 - Movimientos de inventario
-###NEGOCIOS
+### NEGOCIOS
 - Clientes
 - Contratos
 - Centros de Trabajo
